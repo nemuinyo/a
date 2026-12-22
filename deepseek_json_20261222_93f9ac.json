@@ -1,0 +1,31 @@
+{
+  "name": "LiveContainer (Custom Latest)",
+  "identifier": "com.custom.livecontainer.source",
+  "subtitle": "Custom source for LiveContainer latest IPA",
+  "description": "This custom source tracks the latest LiveContainer.ipa provided by the user.",
+  "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
+  "headerURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
+  "tintColor": "#007AFF",
+  "featuredApps": [
+    "com.kdt.livecontainer"
+  ],
+  "apps": [
+    {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer Team",
+      "subtitle": "Run iOS apps without actually installing them!",
+      "localizedDescription": "LiveContainer lets you run iOS apps inside a container without consuming your free developer account's app limits.",
+      "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
+      "tintColor": "#000000",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "latest",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/latest/LiveContainer.ipa",
+          "size": 0
+        }
+      ]
+    }
+  ]
+}
